@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying manuscript."
+title: "Attention U-Net segmentation and ensemble classification of prostate lesions on biparametric MRI (PROSTATEx): analysis code"
+authors:
+  - family-names: Wamala
+    given-names: John
+  - family-names: Tsinda
+    given-names: Willy
+  - family-names: Obongloch
+    given-names: Johnes
+  - family-names: Wasswa
+    given-names: William
+  - family-names: Nambalirwa
+    given-names: Diana
+license: MIT
+repository-code: "https://github.com/jwamala-cyber/Prostate-Cancer"

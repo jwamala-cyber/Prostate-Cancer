@@ -1,0 +1,13 @@
+# Environment of the reported run (Google Colaboratory, NVIDIA T4 GPU, Python 3.13.16).
+# The same versions are recorded by the pipeline in results/results_v2.json -> "versions".
+tensorflow==2.21.0
+keras==3.13.2
+scikit-learn==1.6.1
+xgboost==3.4.1
+SimpleITK==2.5.8
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+opencv-python==4.14.0.*
+scikit-image==0.25.2
+matplotlib==3.10.0
