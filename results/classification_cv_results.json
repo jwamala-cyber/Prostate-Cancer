@@ -1,0 +1,260 @@
+{
+ "task_A_GGG1_vs_GGG2plus": {
+  "ensemble": {
+   "mean": {
+    "auc": 0.524,
+    "accuracy": 0.649,
+    "balanced_accuracy": 0.534,
+    "macro_f1": 0.52,
+    "qw_kappa": 0.079,
+    "sensitivity": 0.868,
+    "specificity": 0.2
+   },
+   "sd": {
+    "auc": 0.053,
+    "accuracy": 0.05,
+    "balanced_accuracy": 0.051,
+    "macro_f1": 0.059,
+    "qw_kappa": 0.119,
+    "sensitivity": 0.054,
+    "specificity": 0.063
+   },
+   "auc_ci95_repeat1": [
+    0.446,
+    0.699
+   ],
+   "confusion_repeat1": [
+    [
+     6,
+     30
+    ],
+    [
+     8,
+     66
+    ]
+   ]
+  },
+  "logistic_ADC_only": {
+   "mean": {
+    "auc": 0.616,
+    "accuracy": 0.547,
+    "balanced_accuracy": 0.578,
+    "macro_f1": 0.542,
+    "qw_kappa": 0.132,
+    "sensitivity": 0.489,
+    "specificity": 0.667
+   },
+   "sd": {
+    "auc": 0.014,
+    "accuracy": 0.017,
+    "balanced_accuracy": 0.017,
+    "macro_f1": 0.017,
+    "qw_kappa": 0.029,
+    "sensitivity": 0.02,
+    "specificity": 0.02
+   },
+   "auc_ci95_repeat1": [
+    0.501,
+    0.715
+   ],
+   "confusion_repeat1": [
+    [
+     24,
+     12
+    ],
+    [
+     37,
+     37
+    ]
+   ]
+  },
+  "n": 110,
+  "patients": 98,
+  "majority_accuracy": 0.6727272727272727
+ },
+ "task_B_GGG_1_2_3plus": {
+  "ensemble": {
+   "mean": {
+    "auc": 0.501,
+    "accuracy": 0.322,
+    "balanced_accuracy": 0.318,
+    "macro_f1": 0.317,
+    "qw_kappa": -0.069
+   },
+   "sd": {
+    "auc": 0.026,
+    "accuracy": 0.028,
+    "balanced_accuracy": 0.029,
+    "macro_f1": 0.028,
+    "qw_kappa": 0.092
+   },
+   "auc_ci95_repeat1": [
+    0.457,
+    0.615
+   ],
+   "confusion_repeat1": [
+    [
+     13,
+     13,
+     10
+    ],
+    [
+     11,
+     17,
+     12
+    ],
+    [
+     16,
+     12,
+     6
+    ]
+   ]
+  },
+  "logistic_ADC_only": {
+   "mean": {
+    "auc": 0.541,
+    "accuracy": 0.395,
+    "balanced_accuracy": 0.404,
+    "macro_f1": 0.373,
+    "qw_kappa": 0.149
+   },
+   "sd": {
+    "auc": 0.021,
+    "accuracy": 0.026,
+    "balanced_accuracy": 0.026,
+    "macro_f1": 0.029,
+    "qw_kappa": 0.024
+   },
+   "auc_ci95_repeat1": [
+    0.435,
+    0.599
+   ],
+   "confusion_repeat1": [
+    [
+     24,
+     4,
+     8
+    ],
+    [
+     20,
+     5,
+     15
+    ],
+    [
+     17,
+     2,
+     15
+    ]
+   ]
+  },
+  "n": 110,
+  "patients": 98,
+  "majority_accuracy": 0.36363636363636365
+ },
+ "task_C_clinsig": {
+  "ensemble": {
+   "mean": {
+    "auc": 0.751,
+    "accuracy": 0.775,
+    "balanced_accuracy": 0.638,
+    "macro_f1": 0.653,
+    "qw_kappa": 0.315,
+    "sensitivity": 0.362,
+    "specificity": 0.913,
+    "sens_at_nested_threshold": 0.814,
+    "spec_at_nested_threshold": 0.543,
+    "bal_acc_at_nested_threshold": 0.678
+   },
+   "sd": {
+    "auc": 0.011,
+    "accuracy": 0.011,
+    "balanced_accuracy": 0.014,
+    "macro_f1": 0.016,
+    "qw_kappa": 0.031,
+    "sensitivity": 0.028,
+    "specificity": 0.013,
+    "sens_at_nested_threshold": 0.011,
+    "spec_at_nested_threshold": 0.033,
+    "bal_acc_at_nested_threshold": 0.017
+   },
+   "auc_ci95_repeat1": [
+    0.693,
+    0.821
+   ],
+   "confusion_repeat1": [
+    [
+     202,
+     19
+    ],
+    [
+     45,
+     29
+    ]
+   ],
+   "confusion_nested_threshold_repeat1": [
+    [
+     127,
+     94
+    ],
+    [
+     13,
+     61
+    ]
+   ]
+  },
+  "logistic_ADC_only": {
+   "mean": {
+    "auc": 0.718,
+    "accuracy": 0.678,
+    "balanced_accuracy": 0.695,
+    "macro_f1": 0.643,
+    "qw_kappa": 0.313,
+    "sensitivity": 0.73,
+    "specificity": 0.661,
+    "sens_at_nested_threshold": 0.805,
+    "spec_at_nested_threshold": 0.5,
+    "bal_acc_at_nested_threshold": 0.653
+   },
+   "sd": {
+    "auc": 0.009,
+    "accuracy": 0.007,
+    "balanced_accuracy": 0.008,
+    "macro_f1": 0.007,
+    "qw_kappa": 0.012,
+    "sensitivity": 0.019,
+    "specificity": 0.012,
+    "sens_at_nested_threshold": 0.023,
+    "spec_at_nested_threshold": 0.027,
+    "bal_acc_at_nested_threshold": 0.015
+   },
+   "auc_ci95_repeat1": [
+    0.652,
+    0.789
+   ],
+   "confusion_repeat1": [
+    [
+     147,
+     74
+    ],
+    [
+     20,
+     54
+    ]
+   ],
+   "confusion_nested_threshold_repeat1": [
+    [
+     113,
+     108
+    ],
+    [
+     13,
+     61
+    ]
+   ]
+  },
+  "n": 295,
+  "patients": 197,
+  "majority_accuracy": 0.7491525423728813
+ },
+ "target_sensitivity_inner": 0.8
+}

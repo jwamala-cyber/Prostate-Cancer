@@ -1,0 +1,4 @@
+set,patients,lesions,lesions_in_crop,clinsig_lesions,slices,lesion_slices,lesion_free_slices,lesion_pixel_%,GGG1,GGG2,GGG3,GGG4,GGG5
+train,138,210,210,51,2803,773,2030,0.247,25,27,11,6,7
+val,20,25,25,8,412,92,320,0.141,3,4,3,1,0
+test,40,60,60,15,825,226,599,0.194,8,9,5,1,0

@@ -1,0 +1,397 @@
+{
+ "versions": {
+  "python": "3.13.16",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "xgboost": "3.4.1",
+  "tensorflow": "2.21.0",
+  "keras": "3.13.2",
+  "SimpleITK": "2.5.8",
+  "cv2": "4.14.0",
+  "skimage": "0.25.2",
+  "matplotlib": "3.10.0",
+  "gpu": "[PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]"
+ },
+ "labels": {
+  "contoured_lesions": 299,
+  "clinsig": 76,
+  "ggg_path_n": 112,
+  "ggg_path_dist": {
+   "1": 36,
+   "2": 41,
+   "3": 20,
+   "4": 8,
+   "5": 7
+  }
+ },
+ "loaded": {
+  "patients": 198,
+  "lesions": 295,
+  "skipped": [
+   [
+    "ProstateX-0025",
+    "Exception thrown in SimpleITK ImageFileReader_Execute: /work/src/Code/IO/src/sit"
+   ],
+   [
+    "ProstateX-0113",
+    "Exception thrown in SimpleITK ImageFileReader_Execute: /work/src/Code/IO/src/sit"
+   ],
+   [
+    "ProstateX-0203",
+    "Exception thrown in SimpleITK ImageFileReader_Execute: /work/src/Code/IO/src/sit"
+   ]
+  ],
+  "lesion_volume_mm3_median_iqr": [
+   830.25,
+   382.5,
+   1621.170064287187
+  ]
+ },
+ "split_table": [
+  {
+   "set": "train",
+   "patients": 138,
+   "lesions": 210,
+   "lesions_in_crop": 210,
+   "clinsig_lesions": 51,
+   "slices": 2803,
+   "lesion_slices": 773,
+   "lesion_free_slices": 2030,
+   "lesion_pixel_%": 0.247,
+   "GGG1": 25,
+   "GGG2": 27,
+   "GGG3": 11,
+   "GGG4": 6,
+   "GGG5": 7
+  },
+  {
+   "set": "val",
+   "patients": 20,
+   "lesions": 25,
+   "lesions_in_crop": 25,
+   "clinsig_lesions": 8,
+   "slices": 412,
+   "lesion_slices": 92,
+   "lesion_free_slices": 320,
+   "lesion_pixel_%": 0.141,
+   "GGG1": 3,
+   "GGG2": 4,
+   "GGG3": 3,
+   "GGG4": 1,
+   "GGG5": 0
+  },
+  {
+   "set": "test",
+   "patients": 40,
+   "lesions": 60,
+   "lesions_in_crop": 60,
+   "clinsig_lesions": 15,
+   "slices": 825,
+   "lesion_slices": 226,
+   "lesion_free_slices": 599,
+   "lesion_pixel_%": 0.194,
+   "GGG1": 8,
+   "GGG2": 9,
+   "GGG3": 5,
+   "GGG4": 1,
+   "GGG5": 0
+  }
+ ],
+ "selected_epoch": 19,
+ "epochs_run": 39,
+ "segmentation": {
+  "val": {
+   "dice_lesion_slices": 0.35980351624146584,
+   "iou_lesion_slices": 0.2649038080563851,
+   "dice_pooled": 0.29460839247914333,
+   "iou_pooled": 0.17275116822429906,
+   "lesion_slice_detection_rate": 0.717391304347826,
+   "false_positive_rate_lesion_free_slices": 0.365625,
+   "pixel_accuracy": 0.996240234375,
+   "all_background_pixel_accuracy": 0.9985883457220874,
+   "n_slices": 412,
+   "n_lesion_slices": 92,
+   "lesions": 25,
+   "lesions_detected": 20,
+   "lesion_sensitivity": 0.8,
+   "false_positive_components": 174,
+   "clinsig_lesions": 8,
+   "clinsig_detected": 7,
+   "clinsig_sensitivity": 0.875
+  },
+  "test": {
+   "dice_lesion_slices": 0.26162646361846403,
+   "iou_lesion_slices": 0.193900567094824,
+   "dice_pooled": 0.3245829027019046,
+   "iou_pooled": 0.19373259543868307,
+   "lesion_slice_detection_rate": 0.5,
+   "false_positive_rate_lesion_free_slices": 0.332220367278798,
+   "pixel_accuracy": 0.9967509943181818,
+   "all_background_pixel_accuracy": 0.9980581912878788,
+   "n_slices": 825,
+   "n_lesion_slices": 226,
+   "lesions": 60,
+   "lesions_detected": 38,
+   "lesion_sensitivity": 0.6333333333333333,
+   "false_positive_components": 319,
+   "clinsig_lesions": 15,
+   "clinsig_detected": 12,
+   "clinsig_sensitivity": 0.8
+  }
+ },
+ "figure1_case": {
+  "ProxID": "ProstateX-0055",
+  "fid": 1,
+  "zone": "AS",
+  "ggg": 3
+ },
+ "task_A_GGG1_vs_GGG2plus": {
+  "ensemble": {
+   "mean": {
+    "auc": 0.5241,
+    "accuracy": 0.6491,
+    "balanced_accuracy": 0.5338,
+    "macro_f1": 0.5204,
+    "qw_kappa": 0.0792,
+    "sensitivity": 0.8676,
+    "specificity": 0.2
+   },
+   "sd": {
+    "auc": 0.0535,
+    "accuracy": 0.0505,
+    "balanced_accuracy": 0.0515,
+    "macro_f1": 0.0594,
+    "qw_kappa": 0.1191,
+    "sensitivity": 0.0535,
+    "specificity": 0.0633
+   },
+   "auc_ci95_repeat1": [
+    0.44626131444313266,
+    0.6989098524024994
+   ],
+   "confusion_repeat1": [
+    [
+     6,
+     30
+    ],
+    [
+     8,
+     66
+    ]
+   ]
+  },
+  "logistic_ADC_only": {
+   "mean": {
+    "auc": 0.6158,
+    "accuracy": 0.5473,
+    "balanced_accuracy": 0.5779,
+    "macro_f1": 0.5416,
+    "qw_kappa": 0.1317,
+    "sensitivity": 0.4892,
+    "specificity": 0.6667
+   },
+   "sd": {
+    "auc": 0.0144,
+    "accuracy": 0.0175,
+    "balanced_accuracy": 0.0171,
+    "macro_f1": 0.0169,
+    "qw_kappa": 0.0294,
+    "sensitivity": 0.02,
+    "specificity": 0.0196
+   },
+   "auc_ci95_repeat1": [
+    0.5014076151121605,
+    0.7145848214285714
+   ],
+   "confusion_repeat1": [
+    [
+     24,
+     12
+    ],
+    [
+     37,
+     37
+    ]
+   ]
+  },
+  "n": 110,
+  "patients": 98,
+  "class_counts": {
+   "0": 36,
+   "1": 74
+  },
+  "majority_accuracy": 0.6727272727272727
+ },
+ "task_B_GGG_1_2_3plus": {
+  "ensemble": {
+   "mean": {
+    "auc": 0.5008,
+    "accuracy": 0.3218,
+    "balanced_accuracy": 0.3183,
+    "macro_f1": 0.3173,
+    "qw_kappa": -0.0693
+   },
+   "sd": {
+    "auc": 0.0262,
+    "accuracy": 0.0285,
+    "balanced_accuracy": 0.0286,
+    "macro_f1": 0.028,
+    "qw_kappa": 0.0916
+   },
+   "auc_ci95_repeat1": [
+    0.45702936501470387,
+    0.6145733944240563
+   ],
+   "confusion_repeat1": [
+    [
+     13,
+     13,
+     10
+    ],
+    [
+     11,
+     17,
+     12
+    ],
+    [
+     16,
+     12,
+     6
+    ]
+   ]
+  },
+  "logistic_ADC_only": {
+   "mean": {
+    "auc": 0.5412,
+    "accuracy": 0.3945,
+    "balanced_accuracy": 0.4039,
+    "macro_f1": 0.373,
+    "qw_kappa": 0.1491
+   },
+   "sd": {
+    "auc": 0.0207,
+    "accuracy": 0.0262,
+    "balanced_accuracy": 0.0259,
+    "macro_f1": 0.0288,
+    "qw_kappa": 0.0236
+   },
+   "auc_ci95_repeat1": [
+    0.4348083250307555,
+    0.5985764961419473
+   ],
+   "confusion_repeat1": [
+    [
+     24,
+     4,
+     8
+    ],
+    [
+     20,
+     5,
+     15
+    ],
+    [
+     17,
+     2,
+     15
+    ]
+   ]
+  },
+  "n": 110,
+  "patients": 98,
+  "class_counts": {
+   "1": 36,
+   "2": 40,
+   "3": 34
+  },
+  "majority_accuracy": 0.36363636363636365
+ },
+ "task_C_clinsig": {
+  "ensemble": {
+   "mean": {
+    "auc": 0.7514,
+    "accuracy": 0.7749,
+    "balanced_accuracy": 0.6376,
+    "macro_f1": 0.6526,
+    "qw_kappa": 0.3149,
+    "sensitivity": 0.3622,
+    "specificity": 0.9131
+   },
+   "sd": {
+    "auc": 0.011,
+    "accuracy": 0.0109,
+    "balanced_accuracy": 0.0142,
+    "macro_f1": 0.0159,
+    "qw_kappa": 0.0311,
+    "sensitivity": 0.0277,
+    "specificity": 0.013
+   },
+   "auc_ci95_repeat1": [
+    0.6930943619848968,
+    0.8214309523809523
+   ],
+   "confusion_repeat1": [
+    [
+     202,
+     19
+    ],
+    [
+     45,
+     29
+    ]
+   ]
+  },
+  "logistic_ADC_only": {
+   "mean": {
+    "auc": 0.7178,
+    "accuracy": 0.678,
+    "balanced_accuracy": 0.6952,
+    "macro_f1": 0.6432,
+    "qw_kappa": 0.313,
+    "sensitivity": 0.7297,
+    "specificity": 0.6606
+   },
+   "sd": {
+    "auc": 0.0086,
+    "accuracy": 0.0072,
+    "balanced_accuracy": 0.008,
+    "macro_f1": 0.0067,
+    "qw_kappa": 0.0124,
+    "sensitivity": 0.0191,
+    "specificity": 0.0115
+   },
+   "auc_ci95_repeat1": [
+    0.6520758449646894,
+    0.7890546403420523
+   ],
+   "confusion_repeat1": [
+    [
+     147,
+     74
+    ],
+    [
+     20,
+     54
+    ]
+   ]
+  },
+  "n": 295,
+  "patients": 197,
+  "class_counts": {
+   "0": 221,
+   "1": 74
+  },
+  "majority_accuracy": 0.7491525423728813
+ },
+ "integrated_test": {
+  "lesions": 23,
+  "ggg2plus": 15,
+  "detected": 19,
+  "auc_reference_regions": 0.5666666666666667,
+  "accuracy_reference_regions": 0.7391304347826086,
+  "auc_segmented_regions_detected": 0.34523809523809523,
+  "accuracy_segmented_regions_detected": 0.631578947368421
+ }
+}
